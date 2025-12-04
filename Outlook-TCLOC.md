@@ -25,11 +25,10 @@ Welcome to the Outlook documentation Wiki. This manual is written in English for
 7. [Set a Reminder for an Event](Set-a-Reminder-for-an-Event)  
 8. [Use Rules to Sort Emails Automatically](Use-Rules-to-Sort-Emails-Automatically)  
 9. [Share Calendars and Delegate Access](Share-Calendars-and-Delegate-Access)  
-10. [Install and Manage Outlook Add-ins](Install-and-Manage-Outlook-Add-ins)  
-11. [Search for Emails Quickly](Search-for-Emails-Quickly)  
+
 
 ---
 
 ### 📚 References
-- [Outlook Keyboard Shortcuts Reference](Outlook-Keyboard-Shortcuts-Reference)  
-- [Outlook Startup Options Reference](Outlook-Startup-Options-Reference)  
+10.[Outlook Keyboard Shortcuts Reference](Outlook-Keyboard-Shortcuts-Reference)  
+11.[Outlook Startup Options Reference](Outlook-Startup-Options-Reference)  
