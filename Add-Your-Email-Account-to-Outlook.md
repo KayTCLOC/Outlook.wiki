@@ -1,7 +1,7 @@
 # Add Your Email Account to Outlook
 
 ## Summary
-Helps end‑users connect their first email account to Outlook so they can start sending and receiving messages.
+Guides end‑users through adding their first email account to Outlook.
 
 ## Audience
 End‑users
@@ -10,37 +10,41 @@ End‑users
 Windows 11, Outlook 2025
 
 ## Last updated
-2025‑12‑02
+2025‑12‑05
+
+## Prerequisites
+- Outlook is installed and running
+- User has valid email account credentials (address and password)
+- Internet connection is available
 
 ## Starting with the first screen
-Open Outlook and click the **File** tab. Customers see the **Account Information** page with options to add or manage accounts.
+When Outlook is opened for the first time, customers see the **Welcome screen** prompting them to add an account.
 
 ## What customers see
-- **Add Account button** in the center of the page
-- Fields for entering email address and password
-- Options to select account type (Exchange, IMAP, POP)
+- Welcome screen with **Add Account** button
+- Dialog box to enter email address and password
+- Confirmation message when account is added
 
 ## Sequence in the UI
-1. File tab → Account Information
-2. Click **Add Account**
-3. Enter email address and password
-4. Select account type if prompted
-5. Confirm settings and click **Finish**
-6. Restart Outlook to load the new account
+1. Launch Outlook
+2. On the Welcome screen, click **Add Account**
+3. Enter your email address and click **Connect**
+4. Enter your password when prompted
+5. Click **OK**
+6. Verify that the account appears in the Folder Pane
 
 ## Supporting concepts
-- **Exchange accounts** synchronize mail, calendar, and contacts automatically
-- **IMAP/POP accounts** require manual server settings
-- Each account creates its own folder set in the navigation pane
+- **Multiple accounts:** Outlook supports adding more than one email account
+- **Authentication:** Some accounts may require two‑factor authentication
+- **Folder Pane:** Displays Inbox, Sent Items, Drafts for each account
 
 ## Supporting reference
-See [How Outlook Stores Your Data (End‑users)](How-Outlook-Stores-Your-Data-End-users)
+See [Outlook Startup Options Reference](Outlook-Startup-Options-Reference)
 
 ## Visuals
-- File tab → Account Information page: Highlight the Add Account button
-- Add Account dialog: Show fields for email and password
-- Account type selection screen: Highlight Exchange, IMAP, POP options
-- Confirmation screen: Show “Finish” button
+- Welcome screen: Highlight Add Account button
+- Account setup dialog: Show email and password fields
+- Folder Pane: Show new account added
 
 ## Related topics
 - [Send Your First Email](Send-Your-First-Email)
