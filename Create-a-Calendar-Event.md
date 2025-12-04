@@ -10,38 +10,43 @@ End‑users
 Windows 11, Outlook 2025
 
 ## Last updated
-2025‑12‑02
+2025‑12‑05
+
+## Prerequisites
+- Outlook is installed and running
+- At least one email account is already added
+- User has access to the Calendar view
 
 ## Starting with the first screen
-Switch to the **Calendar view** using the navigation bar at the bottom of Outlook. Customers see the calendar grid (day, week, or month view) and the ribbon with scheduling options.
+Switch to the **Calendar view** using the navigation bar at the bottom of Outlook.
 
 ## What customers see
 - Calendar grid displaying existing events
-- Ribbon containing the **New Appointment** and **New Meeting** buttons
-- Appointment window with fields for Subject, Location, Start/End time, and Reminder
+- Ribbon containing **New Appointment** and **New Meeting** buttons
+- Appointment window with Subject, Location, Start/End time
 
 ## Sequence in the UI
-1. In Calendar view, click **New Appointment** on the Home ribbon
-2. Enter a **Subject** (e.g., “Team Meeting”)
-3. Enter a **Location** (e.g., “Conference Room A”)
+1. In Calendar view, click **New Appointment**
+2. Enter a **Subject**
+3. Enter a **Location**
 4. Select **Start time** and **End time**
-5. (Optional) Add recurrence via **Options → Recurrence**
+5. (Optional) Add recurrence
 6. Click **Save & Close**
-7. Verify the event appears in the calendar grid
+7. Verify event in calendar grid
 
 ## Supporting concepts
-- **Appointment vs Meeting:** Appointments are personal; meetings include other participants
+- **Appointment vs Meeting:** Appointments are personal; meetings include participants
 - **Recurrence:** Useful for weekly or monthly events
-- **Reminders:** Notify customers before the event begins
+- **Reminders:** Notify customers before event begins
 
 ## Supporting reference
 See [Outlook Keyboard Shortcuts Reference](Outlook-Keyboard-Shortcuts-Reference)
 
 ## Visuals
-- Calendar view: Show the grid and ribbon
+- Calendar view: Show grid and ribbon
 - New Appointment window: Highlight Subject, Location, Start/End fields
-- Recurrence dialog: Show options for repeating events
-- Calendar grid after saving: Display the new event
+- Recurrence dialog: Show options
+- Calendar grid after saving: Display new event
 
 ## Related topics
 - [Set a Reminder for an Event](Set-a-Reminder-for-an-Event)
