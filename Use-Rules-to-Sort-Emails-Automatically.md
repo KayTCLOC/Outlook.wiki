@@ -10,7 +10,12 @@ End‑users
 Windows 11, Outlook 2025
 
 ## Last updated
-2025‑12‑02
+2025‑12‑05
+
+## Prerequisites
+- Outlook is installed and running
+- At least one email account is already added to Outlook
+- User has created or identified folders to use for sorting
 
 ## Starting with the first screen
 From the **Mail view**, customers see the **Home ribbon**. The ribbon includes the **Rules** menu, which opens the Rules and Alerts dialog.
@@ -51,8 +56,8 @@ See [Organize Emails into Folders](Organize-Emails-into-Folders)
 
 ## Example Rule Table
 
-| Condition                | Action              | Example Result                          |
-|--------------------------|---------------------|-----------------------------------------|
-| From manager@example.com | Move to “Projects”  | All emails from manager go to Projects   |
-| Subject contains “Invoice” | Move to “Finance” | All invoice emails go to Finance folder  |
-| Marked as Important      | Flag for follow‑up  | Important emails flagged automatically   |
+| Condition                  | Action              | Example Result                          |
+|----------------------------|---------------------|-----------------------------------------|
+| From manager@example.com   | Move to “Projects”  | All emails from manager go to Projects   |
+| Subject contains “Invoice” | Move to “Finance”   | All invoice emails go to Finance folder  |
+| Marked as Important        | Flag for follow‑up  | Important emails flagged automatically   |
