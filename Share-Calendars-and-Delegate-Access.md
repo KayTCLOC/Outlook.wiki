@@ -10,7 +10,13 @@ End‑users
 Windows 11, Outlook 2025
 
 ## Last updated
-2025‑12‑02
+2025‑12‑05
+
+## Prerequisites
+- Outlook is installed and running
+- At least one email account is already added to Outlook
+- Calendar contains at least one event
+- User knows the email address of the colleague to share with
 
 ## Starting with the first screen
 Switch to the **Calendar view**. Customers see the **Home ribbon** at the top, which includes the **Share Calendar** button.
