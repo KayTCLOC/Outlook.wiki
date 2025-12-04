@@ -12,6 +12,11 @@ Windows 11, Outlook 2025
 ## Last updated
 2025‑12‑02
 
+## Prerequisites
+- Outlook is installed and running
+- At least one email account has been added to Outlook
+- User is connected to the internet
+
 ## Starting with the first screen
 From the **Mail view**, customers see the **Home ribbon** at the top. The ribbon includes the **New Email** button, which opens the compose window.
 
