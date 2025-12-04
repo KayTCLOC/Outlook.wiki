@@ -10,38 +10,43 @@ End‑users
 Windows 11, Outlook 2025
 
 ## Last updated
-2025‑12‑02
+2025‑12‑05
+
+## Prerequisites
+- Outlook is installed and running
+- At least one email account is already added
+- User has existing emails in the Inbox
 
 ## Starting with the first screen
-From the **Mail view**, customers see the **Folder Pane** on the left side of the Outlook window. This pane shows default folders such as Inbox, Sent Items, and Drafts.
+From the **Mail view**, customers see the **Folder Pane** on the left side of the Outlook window.
 
 ## What customers see
-- A list of existing folders in the Folder Pane
-- Messages in the Reading Pane that can be moved
+- List of existing folders
+- Messages in the Reading Pane
 - Right‑click menu options such as **Move → Other Folder** and **New Folder**
 
 ## Sequence in the UI
-1. In Mail view, locate the **Folder Pane** on the left
-2. Right‑click on **Inbox** (or another folder) and select **New Folder**
-3. Type a name for the new folder (e.g., “Projects”)
+1. In Mail view, locate the **Folder Pane**
+2. Right‑click on **Inbox** and select **New Folder**
+3. Type a name for the new folder
 4. Select a message in the message list
 5. Right‑click the message and choose **Move → Projects**
-6. Verify that the message now appears in the new folder
+6. Verify message in the new folder
 
 ## Supporting concepts
-- **Folders vs Categories:** Folders physically store messages, while categories are color labels
-- **Default folders:** Inbox, Sent Items, Drafts, Deleted Items are always present
-- **Custom folders:** Useful for organizing by project, sender, or topic
+- **Folders vs Categories:** Folders store messages; categories are color labels
+- **Default folders:** Inbox, Sent Items, Drafts, Deleted Items
+- **Custom folders:** Organize by project, sender, or topic
 
 ## Supporting reference
 See [Outlook Keyboard Shortcuts Reference](Outlook-Keyboard-Shortcuts-Reference)
 
 ## Visuals
-- Mail view → Folder Pane: Highlight Inbox and existing folders
-- New Folder dialog: Show where to type the folder name
-- Message list: Select a message to move
-- Right‑click menu: Highlight “Move → Other Folder”
-- Folder Pane after move: Show message inside the new folder
+- Folder Pane: Highlight Inbox and existing folders
+- New Folder dialog: Show name field
+- Message list: Select a message
+- Right‑click menu: Highlight Move option
+- Folder Pane after move: Show message inside new folder
 
 ## Related topics
 - [Send Your First Email](Send-Your-First-Email)
