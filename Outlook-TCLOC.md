@@ -31,8 +31,6 @@ Windows 11, Outlook 2025
 - [Set a Reminder for an Event](...)
 - [Use Rules to Sort Emails Automatically](...)
 - [Share Calendars and Delegate Access](...)
-- [Install and Manage Outlook Add‑ins](...)
-- [Search for Emails Quickly](...)
 
 ## References
 - [Outlook Keyboard Shortcuts Reference](...)
