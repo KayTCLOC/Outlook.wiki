@@ -30,6 +30,8 @@ Switch to the **Calendar view**. Customers see the calendar grid with scheduled 
 4. Click **Save & Close**
 5. At the scheduled time, Outlook displays a pop‑up reminder
 
+![reminder2](https://github.com/KayTCLOC/Outlook/blob/d567966df100a0c325a2250de948bea750ae26fe/reminder2.jpg)
+
 ## Supporting concepts
 - **Reminders:** Help customers avoid missing important events
 - **Default reminder:** Outlook often sets a default reminder (e.g., 15 minutes)
