@@ -33,6 +33,8 @@ From the **Mail view**, customers see the **Home ribbon** at the top. The ribbon
 5. Click **Send**
 6. The message appears in the **Sent Items** folder
 
+![sendmail1](https://github.com/KayTCLOC/Outlook/blob/8ffe8497ab1607bfbee952794887233c75710a06/sendmail1.jpg)
+
 ## Supporting concepts
 - **Drafts folder:** If you close the window before sending, the message is saved in Drafts
 - **Cc/Bcc fields:** Allow you to copy additional recipients
