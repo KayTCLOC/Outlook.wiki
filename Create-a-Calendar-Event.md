@@ -27,6 +27,9 @@ Switch to the **Calendar view** using the navigation bar at the bottom of Outloo
 
 ## Sequence in the UI
 1. In Calendar view, click **New Appointment**
+
+![calendar1](https://github.com/KayTCLOC/Outlook/blob/1e53eaad226678772e092a39065ed4a85f7fd344/calendar1.jpg)
+
 2. Enter a **Subject**
 3. Enter a **Location**
 4. Select **Start time** and **End time**
