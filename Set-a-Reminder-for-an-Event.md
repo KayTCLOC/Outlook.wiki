@@ -22,6 +22,9 @@ Switch to the **Calendar view**. Customers see the calendar grid with scheduled 
 
 ## Sequence in the UI
 1. In Calendar view, double‑click an existing event
+
+![reminder1](https://github.com/KayTCLOC/Outlook/blob/219e67e31bad87cf4ecbc24dc61e50a271e9c39b/reminder1.jpg)
+
 2. In the event window, locate the **Reminder dropdown**
 3. Select a reminder time (e.g., 15 minutes before)
 4. Click **Save & Close**
