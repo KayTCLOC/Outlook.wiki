@@ -33,6 +33,7 @@ Switch to the **Calendar view** using the navigation bar at the bottom of Outloo
 5. (Optional) Add recurrence
 6. Click **Save & Close**
 7. Verify event in calendar grid
+![calendar2](https://github.com/KayTCLOC/Outlook/blob/af4fe3690567adfa134479dfdcf9ea266fdac24e/calendar2.jpg)
 
 ## Supporting concepts
 - **Appointment vs Meeting:** Appointments are personal; meetings include participants
