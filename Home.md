@@ -12,24 +12,24 @@ This Wiki contains concepts, tasks, and references for Outlook 2025, following t
 
 ## Index
 
-## Concepts
-1. [How Outlook Stores Your Data (End‑users)](How-Outlook-Stores-Your-Data-End-users)  
-2. [How Outlook Stores Your Data (Administrators)](How-Outlook-Stores-Your-Data-Administrators)  
+### Concepts
+1. [How Outlook Stores Your Data (End‑users)](https://github.com/kay/outlook/wiki/How-Outlook-Stores-Your-Data-(End-users))
+2. [How Outlook Stores Your Data (Administrators)](https://github.com/kay/outlook/wiki/How-Outlook-Stores-Your-Data-(Administrators))
 
-## Tasks
-3. [Add Your Email Account to Outlook](Add-Your-Email-Account-to-Outlook)  
-4. [Send Your First Email](Send-Your-First-Email)  
-5. [Organize Emails into Folders](Organize-Emails-into-Folders)  
-6. [Create a Calendar Event](Create-a-Calendar-Event)  
-7. [Set a Reminder for an Event](Set-a-Reminder-for-an-Event)  
-8. [Use Rules to Sort Emails Automatically](Use-Rules-to-Sort-Emails-Automatically)  
-9. [Share Calendars and Delegate Access](Share-Calendars-and-Delegate-Access)  
-10. [Install and Manage Outlook Add‑ins](Install-and-Manage-Outlook-Add-ins)  
-11. [Search for Emails Quickly](Search-for-Emails-Quickly)  
+### Tasks
+1. [Add Your Email Account to Outlook](https://github.com/kay/outlook/wiki/Add-Your-Email-Account-to-Outlook)
+2. [Send Your First Email](https://github.com/kay/outlook/wiki/Send-Your-First-Email)
+3. [Organize Emails into Folders](https://github.com/kay/outlook/wiki/Organize-Emails-into-Folders)
+4. [Create a Calendar Event](https://github.com/kay/outlook/wiki/Create-a-Calendar-Event)
+5. [Set a Reminder for an Event](https://github.com/kay/outlook/wiki/Set-a-Reminder-for-an-Event)
+6. [Use Rules to Sort Emails Automatically](https://github.com/kay/outlook/wiki/Use-Rules-to-Sort-Emails-Automatically)
+7. [Share Calendars and Delegate Access](https://github.com/kay/outlook/wiki/Share-Calendars-and-Delegate-Access)
+8. [Install and Manage Outlook Add‑ins](https://github.com/kay/outlook/wiki/Install-and-Manage-Outlook-Add-ins)
+9. [Search for Emails Quickly](https://github.com/kay/outlook/wiki/Search-for-Emails-Quickly)
 
-## References
-12. [Outlook Keyboard Shortcuts Reference](Outlook-Keyboard-Shortcuts-Reference)  
-13. [Outlook Startup Options Reference](Outlook-Startup-Options-Reference)  
+### References
+1. [Outlook Keyboard Shortcuts Reference](https://github.com/kay/outlook/wiki/Outlook-Keyboard-Shortcuts-Reference)
+2. [Outlook Startup Options Reference](https://github.com/kay/outlook/wiki/Outlook-Startup-Options-Reference)
 ---
 
 ## Additional Resources
