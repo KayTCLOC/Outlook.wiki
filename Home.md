@@ -12,25 +12,24 @@ This Wiki contains concepts, tasks, and references for Outlook 2025, following t
 
 ## Index
 
-### Concepts
-1. [Outlook Basics](https://github.com/kay/Outlook-TCLOC/wiki/Outlook-Basics)
-2. [Email Organization](https://github.com/kay/Outlook-TCLOC/wiki/Email-Organization)
+## Concepts
+1. [How Outlook Stores Your Data (End‑users)](How-Outlook-Stores-Your-Data-End-users)  
+2. [How Outlook Stores Your Data (Administrators)](How-Outlook-Stores-Your-Data-Administrators)  
 
-### Tasks
-1. [Create a new email](https://github.com/kay/Outlook-TCLOC/wiki/Create-a-new-email)
-2. [Add an attachment](https://github.com/kay/Outlook-TCLOC/wiki/Add-an-attachment)
-3. [Set up a signature](https://github.com/kay/Outlook-TCLOC/wiki/Set-up-a-signature)
-4. [Search for emails](https://github.com/kay/Outlook-TCLOC/wiki/Search-for-emails)
-5. [Organize with folders](https://github.com/kay/Outlook-TCLOC/wiki/Organize-with-folders)
-6. [Use categories](https://github.com/kay/Outlook-TCLOC/wiki/Use-categories)
-7. [Flag important emails](https://github.com/kay/Outlook-TCLOC/wiki/Flag-important-emails)
-8. [Schedule a meeting](https://github.com/kay/Outlook-TCLOC/wiki/Schedule-a-meeting)
-9. [Manage calendar events](https://github.com/kay/Outlook-TCLOC/wiki/Manage-calendar-events)
+## Tasks
+3. [Add Your Email Account to Outlook](Add-Your-Email-Account-to-Outlook)  
+4. [Send Your First Email](Send-Your-First-Email)  
+5. [Organize Emails into Folders](Organize-Emails-into-Folders)  
+6. [Create a Calendar Event](Create-a-Calendar-Event)  
+7. [Set a Reminder for an Event](Set-a-Reminder-for-an-Event)  
+8. [Use Rules to Sort Emails Automatically](Use-Rules-to-Sort-Emails-Automatically)  
+9. [Share Calendars and Delegate Access](Share-Calendars-and-Delegate-Access)  
+10. [Install and Manage Outlook Add‑ins](Install-and-Manage-Outlook-Add-ins)  
+11. [Search for Emails Quickly](Search-for-Emails-Quickly)  
 
-### References
-1. [Keyboard Shortcuts](https://github.com/kay/Outlook-TCLOC/wiki/Keyboard-Shortcuts)
-2. [Glossary](https://github.com/kay/Outlook-TCLOC/wiki/Glossary)
-
+## References
+12. [Outlook Keyboard Shortcuts Reference](Outlook-Keyboard-Shortcuts-Reference)  
+13. [Outlook Startup Options Reference](Outlook-Startup-Options-Reference)  
 ---
 
 ## Additional Resources
