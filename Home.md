@@ -1,7 +1,7 @@
 # Outlook TCLOC Documentation
 
 Welcome to the Outlook documentation project for TCLOC.  
-This Wiki contains concepts, tasks, and references for Outlook 2025, following the instructor’s template.
+This Wiki contains concepts, tasks, and references for Outlook 2025.
 
 ## How to Navigate
 - Start here at the **Home page** for an overview.
@@ -33,4 +33,4 @@ This Wiki contains concepts, tasks, and references for Outlook 2025, following t
 ---
 
 ## Additional Resources
-- **Swagger API Demo Project**: Fake endpoints documented in [`swagger.yaml`](https://github.com/kay/Outlook-TCLOC/blob/main/swagger.yaml)
+- **Swagger API Demo Project**: Fake endpoints documented in [`swagger.yaml`](https://github.com/kay/Outlook/blob/main/swagger.yaml)
