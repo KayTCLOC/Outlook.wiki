@@ -33,4 +33,4 @@ This Wiki contains concepts, tasks, and references for Outlook 2025.
 ---
 
 ## Additional Resources
-- **Swagger API Demo Project**: Fake endpoints documented in [`swagger.yaml`](https://github.com/kay/Outlook/swagger.yaml)
+- **Swagger API Demo Project**: Fake endpoints documented in [`swagger.yaml`](https://github.com/kay/Outlook/blob/main/swagger.yaml)
