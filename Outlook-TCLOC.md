@@ -20,8 +20,8 @@ Windows 11, Outlook 2025
 ---
 
 ## Concepts
-1. [How Outlook Stores Your Data (End‑users)](How-Outlook-Stores-Your-Data-End-users)  
-2. [How Outlook Stores Your Data (Administrators)](How-Outlook-Stores-Your-Data-Administrators)  
+1. [Outlook Architecture Overview for End‑users)](Outlook-Architecture-Overview-for-End‑users)  
+2. [How Outlook Stores Your Data (End-users)](How-Outlook-Stores-Your-Data-End-users)  
 
 ## Tasks
 3. [Add Your Email Account to Outlook](Add-Your-Email-Account-to-Outlook)  
