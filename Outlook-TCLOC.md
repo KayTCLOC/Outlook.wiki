@@ -20,7 +20,7 @@ Windows 11, Outlook 2025
 ---
 
 ## Concepts
-1. [Outlook Architecture Overview for End‑users)](Outlook-Architecture-Overview-for-End-users)  
+1. [Outlook Architecture Overview for End‑users](Outlook-Architecture-Overview-for-End-users)  
 2. [How Outlook Stores Your Data (End-users)](How-Outlook-Stores-Your-Data-End-users)  
 
 ## Tasks
